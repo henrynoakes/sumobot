@@ -1,0 +1,5 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "symbols") (type "KiCad") (uri "${KIPRJMOD}/lib/symbols.kicad_sym") (options "") (descr ""))
+	(lib (name "terminal_symbols") (type "KiCad") (uri "${KIPRJMOD}/lib/terminal_symbols.kicad_sym") (options "") (descr ""))
+)
