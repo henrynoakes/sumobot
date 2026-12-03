@@ -496,158 +496,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:Fuse"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "F"
-				(at 2.032 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Fuse"
-				(at -1.905 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at -1.778 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Fuse"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "fuse"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "*Fuse*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Fuse_0_1"
-				(rectangle
-					(start -0.762 -2.54)
-					(end 0.762 2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54) (xy 0 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "Fuse_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Switch:SW_SPST"
 			(pin_names
 				(offset 0)
@@ -2470,16 +2318,6 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 36.83) (xy 64.77 36.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5ec5ae56-3349-4175-a1f1-fed7a92f1349")
-	)
-	(wire
-		(pts
 			(xy 72.39 87.63) (xy 80.01 87.63)
 		)
 		(stroke
@@ -2530,7 +2368,7 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 36.83) (xy 53.34 36.83)
+			(xy 36.83 36.83) (xy 64.77 36.83)
 		)
 		(stroke
 			(width 0)
@@ -4482,86 +4320,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:Fuse")
-		(at 57.15 36.83 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3d6742a7-daf1-4d08-a9a9-00e18835be69")
-		(property "Reference" "F1"
-			(at 57.15 30.48 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Fuse"
-			(at 57.15 33.02 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 57.15 38.608 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 57.15 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Fuse"
-			(at 57.15 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "82044681-2d42-4865-885d-6e4adea2863c")
-		)
-		(pin "1"
-			(uuid "408cd790-6907-4072-9410-55c16ce8fead")
-		)
-		(instances
-			(project "sumobot"
-				(path "/fa06eb2b-565c-4193-b329-67a7f3622e44"
-					(reference "F1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 203.2 120.65 270)
 		(unit 1)
@@ -6007,8 +5765,7 @@
 		(members "00abf5ba-2d51-44a7-800a-173e65205723" "03a24f1f-e711-4a4b-85c0-d00707c5b336"
 			"03c157e3-e885-48f7-8965-3199306e52d3" "160616c1-4aeb-40b7-8b4c-8709b6a81d12"
 			"22a15a6c-c397-4098-a141-64491f03fa5d" "2957a4a6-0d21-4971-a1cd-294936790398"
-			"357eac7e-51eb-4bb6-9b03-0f434c75d6d7" "3d6742a7-daf1-4d08-a9a9-00e18835be69"
-			"5ec5ae56-3349-4175-a1f1-fed7a92f1349" "5ed438ad-230e-42f2-b9b8-8c20cbd09a54"
+			"357eac7e-51eb-4bb6-9b03-0f434c75d6d7" "5ed438ad-230e-42f2-b9b8-8c20cbd09a54"
 			"602d849a-a3dc-440a-81dc-b696a1c07f14" "62013aca-379d-49c6-ac29-cd1078135a94"
 			"6b547ab8-bb39-4549-9971-86b4bc3aa6b4" "71ae7187-5caa-43de-9317-9f85a6e41e61"
 			"723800d8-17d9-4072-b192-25e2e9d0dbb8" "7d5453ac-aeb9-4b6b-b10f-22ab41107a48"
